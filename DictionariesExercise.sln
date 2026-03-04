@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DictionariesExercise", "DictionariesExercise.csproj", "{5D9B1246-4650-4870-99D6-AA81260DC914}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D9B1246-4650-4870-99D6-AA81260DC914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D9B1246-4650-4870-99D6-AA81260DC914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D9B1246-4650-4870-99D6-AA81260DC914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D9B1246-4650-4870-99D6-AA81260DC914}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC2189FC-56F5-4CE3-A7E7-94610EE6ED86}
+	EndGlobalSection
+EndGlobal
